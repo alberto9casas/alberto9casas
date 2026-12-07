@@ -1,17 +1,13 @@
-<!-- CABECERA VISUAL NEGRO + MORADO + BLANCO -->
+<!-- CABECERA PERSONALIZADA NEGRO + MORADO + BLANCO -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:3B0764,100:7E22CE&height=170&section=header&text=ALBERTO%20CASAS&fontSize=46&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn" width="100%" />
-
-  ### Full Stack Developer ➔ Data Engineering & AI
-
-  **Máster en IA y Big Data (Tajamar Tech)** · **Desarrollador Web (DAW)** · **Microsoft Certified: DP-800**
+  <img src="./banner.svg" alt="Alberto Casas - Full Stack Developer to Data Engineering & AI" width="100%" />
 
   <br/>
+  <br/>
+  
+  **Máster en IA y Big Data (Tajamar Tech)** · **Desarrollador Web (DAW)** · **Microsoft Certified: DP-800**
 
-  <!-- PILARES DEL MÁSTER (ESTILO PÍLDORA NEGRO + MORADO) -->
-  <img src="https://img.shields.io/badge/🐍_Python_%26_SQL-18181B?style=for-the-badge&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/⚡_Big_Data_%2F_ETL-3B0764?style=for-the-badge&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/☁️_Cloud_%26_Azure-18181B?style=for-the-badge&logoColor=white" />&nbsp;<img src="https://img.shields.io/badge/🤖_AI_%26_ML-7E22CE?style=for-the-badge&logoColor=white" />
 
-  <br/><br/>
 
   <!-- ANIMACIÓN EN MORADO NEÓN -->
   <a href="https://git.io/typing-svg">
