@@ -1,47 +1,24 @@
+<!-- CABECERA VISUAL + TU INICIO ORIGINAL -->
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=header" width="100%" />
 
-# ¡Hola! Soy Alberto Casas 👋
+  # ¡Hola! Soy Alberto Casas 👋
 
-**Máster en IA y Big Data (Tajamar Tech)** · **Desarrollador Web (DAW)** · **Microsoft Certified: DP-800**
+  **Máster en IA y Big Data (Tajamar Tech)** · **Desarrollador Web (DAW)** · **Microsoft Certified: DP-800**
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
-[![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.linux.org/)
+  <br/>
 
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Desarrollo+Full+Stack+%2B+Arquitectura+Cloud+en+Azure;Construyendo+PannaStreet%2C+CAJEO+y+modelos+predictivos;Ingenier%C3%ADa+de+Datos%2C+Automatizaci%C3%B3n+y+Desarrollo+Web" alt="Typing SVG" />
+  </a>
+
+  <br/>
+
+  <!-- TUS BADGES ORIGINALES -->
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /></a>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /></a>
+  <a href="https://azure.microsoft.com/"><img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" /></a>
+  <a href="https://powerbi.microsoft.com/"><img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" /></a>
+  <a href="https://www.linux.org/"><img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" /></a>
 </div>
-
----
-
-## 🚀 En qué estoy trabajando ahora
-
-* 📊 **Predicción de Demanda en Retail Moda (`retail-moda-prediccion-demanda-azure`):** Proyecto del máster centrado en arquitectura cloud en Azure, procesamiento de datos, modelado predictivo y analítica.
-* ☁️ **Arquitectura Cloud en Azure (`CAJEO`):** Desarrollo de despliegue en la nube para aplicación web grupal utilizando servicios PaaS de Azure (como Azure App Service y Azure Container Instances).
-* 🐍 **Labs y Prácticas del Máster:** Programación orientada a objetos en Python, tratamiento de ficheros, flujos de trabajo con Git y preparación de sesiones técnicas.
-* 🏅 **Certificaciones & Comunidad:** Recién certificada **Microsoft DP-800** (noviembre de 2026) y participando en eventos técnicos como *GitHub Dev Days Students Madrid 2026* y *NetCoreConf*.
-
----
-
-## 🛠️ Trayectoria y proyectos destacados
-
-* **Grado Superior en Desarrollo de Aplicaciones Web (DAW):** Finalizado en 2026. Desarrollé el frontend en **React + TypeScript** para **PannaStreet**, una plataforma web de minijuegos diarios de fútbol (masculino y femenino) y ligas entre amigos, trabajando en equipo junto al backend en Node.js/TypeScript y *scraping*.
-* **3 años en Grado de Ingeniería Informática (UC3M):** Base sólida en fundamentos de programación, estructuras, sistemas y resolución de problemas técnicos.
-* **Grado Medio en Gestión Administrativa y experiencia en FREMAP:** Base organizativa y experiencia previa como auxiliar administrativo, que aplico hoy a la automatización de procesos y organización de proyectos.
-* **Prototipado y flujos de trabajo:** Diseño de prototipos de baja fidelidad, historias de usuario, *Definition of Ready* y tableros en Trello para iniciativas como **TAJAFIX**, además de automatizaciones con Python y librerías de Excel/PDF (`xlwings`, `pdfplumber`).
-
----
-
-## 💻 Stack y herramientas habituales
-
-* **Lenguajes:** Python, Java, TypeScript, JavaScript, SQL, PHP, C#, HTML / CSS / Tailwind CSS
-* **Datos, BI y Cloud:** Microsoft Azure, Power BI, PySpark, SQL, automatización con Python
-* **Web, Servidores y Entorno:** React, Node.js, Linux, Apache, Tomcat, Git / GitHub
-
----
-
-## 📫 Contacto
-
-* **LinkedIn:** `www.linkedin.com/in/alberto-casas-ramirez`
-* www.linkedin.com/in/alberto-casas-ramirez
